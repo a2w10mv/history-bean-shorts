@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.broken
+prev/
+frames/
+*.mp4
+*.wav
+.DS_Store
